@@ -1,0 +1,347 @@
+export const copy = {
+  es: {
+    title: 'Bruno Murua · Desarrollo web independiente',
+    description:
+      'Webs con personalidad y herramientas digitales a medida. Desarrollo freelance desde Barcelona, con trato directo y un alcance claro.',
+    captureNote:
+      'Capturas reales de las demos en castellano. Conceptos propios; no son clientes ni obras reales.',
+    close: 'Cerrar proyecto',
+    skip: 'Saltar al contenido',
+    home: 'Bruno Murua, inicio',
+    nav: ['Proyectos', 'Qué hago', 'Sobre mí'],
+    talk: 'Hablemos',
+    language: 'Idioma',
+    heading: ['Tu negocio, más claro.', 'El siguiente paso, fácil.'],
+    intro:
+      'Diseño y desarrollo webs para que se entienda qué ofreces, por qué elegirte y cómo contactar. Desde Barcelona, contigo en cada decisión.',
+    explore: 'Explorar los conceptos',
+    notice: 'Conceptos propios. No son encargos de clientes.',
+    navLabel: 'Secciones',
+    compareLabel: 'Boceto ↔ Web',
+    compareNotes: ['así empieza', 'así queda'],
+    compareAria: 'Comparar el boceto con la web terminada',
+    compareValue: 'boceto visible',
+    sketchAlt: 'Boceto a bolígrafo de la web',
+    serviceTitle: 'Qué te llevas',
+    select: 'Elegir concepto',
+    selected: 'Ahora en pantalla',
+    workTitle: 'Distintas ideas. Distintas formas.',
+    workIntro:
+      'Una web de estudio no debería parecerse a una herramienta de trabajo. Cada concepto explora un lenguaje y una necesidad distintos.',
+    concept: 'Concepto de portfolio',
+    approach: 'Ver el enfoque',
+    demo: 'Abrir la demo',
+    caseLabels: ['Objetivo', 'Decisión', 'Qué puedes probar'],
+    projectNotes: [
+      [
+        'Ayudar a valorar la mirada del estudio antes de consultar.',
+        'Dar protagonismo al espacio y a los materiales, sin inventar obras ni clientes.',
+        'Abrir la galería, cambiar de imagen y probar la consulta local sin enviar datos.',
+      ],
+      [
+        'Explicar qué se puede automatizar sin perder la decisión humana.',
+        'Un flujo visible con revisión antes de continuar; los estados explican qué ocurre.',
+        'Iniciar una solicitud, aprobarla o devolverla y restablecer la simulación.',
+      ],
+      [
+        'Ordenar los servicios y ayudar a preparar una consulta útil.',
+        'Lenguaje directo y jerarquía tranquila para un sector que necesita confianza.',
+        'Elegir autónomo o empresa y ver cómo preparar una consulta de ejemplo.',
+      ],
+      ['Que reservar el vermut del domingo sea tan fácil como pedirlo en la barra.', 'Barra fija tipo ticket abajo y tipografía de cartel; nada de menús escondidos.', 'Girar la pizarra del día, elegir día y hora en el ticket y ver la carta.'],
+      ['Que alguien con dolor pida cita sin leer de más.', 'Lexend grande, una sola llamada coral y columna fija con la cita.', 'Tocar una zona del cuerpo, ver el tratamiento y probar la cita simulada.'],
+      ['Que cada pieza se vea como en una galería y se pueda imaginar en casa.', 'Marca enorme, tira de categorías como navegación y mucho espacio.', 'Cambiar el esmalte del jarrón, añadir al carrito de prueba y reservar una plaza.'],
+    ],
+    projectTypes: [
+      'Arquitectura e interiorismo',
+      'Automatización operativa',
+      'Asesoría para negocios',
+      'Vermutería de barrio',
+      'Fisioterapia',
+      'Taller de cerámica',
+    ],
+    projectDescriptions: [
+      'Atelier pone el espacio por delante: fotografía amplia, ritmo pausado y tipografía editorial. Es un concepto: no representa una obra construida.',
+      'Línea explora una herramienta de automatización operativa: una solicitud pasa por revisión humana antes de continuar. Simulación local, sin servicios conectados.',
+      'Arista plantea una web sobria para una asesoría ficticia: servicios claros, preguntas frecuentes y consulta de demostración. No presta servicios reales.',
+      'Vermut Lola es una vermutería ficticia del Poble-sec: cartel de mercado, pizarra del vermut del día y reserva de mesa en un ticket. Sin barra de navegación arriba: todo a mano del pulgar.',
+      'Fisio Gràcia es una clínica ficticia para gente que pasa el día sentada: letra grande que se lee sin esfuerzo, cita siempre a mano y un mapa del cuerpo para decir dónde duele.',
+      'Nua Ceràmica es un taller ficticio que vende piezas hechas a mano y clases de torno: galería con aire, selector de esmalte que cambia la pieza y plazas para el sábado.',
+    ],
+    
+    deliverables: [
+      'Una web que explica tu oferta desde la primera pantalla',
+      'Versión móvil cuidada desde el primer boceto',
+      'Un contacto fácil de encontrar',
+      'Textos e imágenes revisados contigo',
+      'Publicación y dominio configurados',
+    ],
+    processTitle: 'Cómo trabajamos',
+    steps: [
+      [
+        'Hablamos y acordamos el alcance',
+        'Objetivo, contenidos y plazo, por escrito antes de empezar.',
+      ],
+      [
+        'Ves una propuesta real antes de construir',
+        'Revisamos diseño y textos en tu móvil y en el ordenador.',
+      ],
+      [
+        'Publicamos y te explico cómo seguir',
+        'Dominio, puesta en marcha y una guía breve para pedir cambios.',
+      ],
+    ],
+    stepAlts: [
+      'Bocetos de una web en papel',
+      'Captura de la demo Atelier',
+      'Captura móvil de la demo Línea',
+    ],
+    
+
+    aboutTitle: 'Trabajas directamente conmigo.',
+    about:
+      'Soy Bruno, desarrollador full-stack en Barcelona. Llevo 3 años construyendo webs y aplicaciones y ahora trabajo como freelance.',
+    aboutMore:
+      'Hablas con la misma persona que diseña y programa tu web, desde la primera llamada hasta la publicación.',
+    github: 'Explorar mi GitHub',
+    location: 'Barcelona, trabajo en remoto',
+    contactTitle: 'Cuéntame qué quieres construir.',
+    contactIntro: 'Te responderé personalmente.',
+    contactChecklist: ['Qué necesitas', 'Para cuándo', 'Qué tienes ya'],
+    email: 'Escríbeme',
+    subject: 'Hablemos de mi proyecto',
+    footer: 'Desarrollo web independiente',
+    voiceGuide: 'Guía para elegir voz',
+    back: 'Volver arriba',
+  },
+  ca: {
+    title: 'Bruno Murua · Desenvolupament web independent',
+    description:
+      'Webs amb personalitat i eines digitals a mida. Desenvolupament freelance des de Barcelona, amb tracte directe i un abast clar.',
+    captureNote:
+      'Captures reals de les demos en català. Conceptes propis; no són clients ni obres reals.',
+    close: 'Tanca el projecte',
+    skip: 'Salta al contingut',
+    home: 'Bruno Murua, inici',
+    nav: ['Projectes', 'Què faig', 'Sobre mi'],
+    talk: 'Parlem-ne',
+    language: 'Idioma',
+    heading: ['El teu negoci, més clar.', 'El següent pas, fàcil.'],
+    intro:
+      'Dissenyo i desenvolupo webs perquè s’entengui què ofereixes, per què triar-te i com contactar. Des de Barcelona, amb tu en cada decisió.',
+    explore: 'Explora els conceptes',
+    notice: 'Conceptes propis. No són encàrrecs de clients.',
+    navLabel: 'Seccions',
+    compareLabel: 'Esbós ↔ Web',
+    compareNotes: ['així comença', 'així queda'],
+    compareAria: 'Comparar l’esbós amb la web acabada',
+    compareValue: 'esbós visible',
+    sketchAlt: 'Esbós a bolígraf de la web',
+    serviceTitle: 'Què t’emportes',
+    select: 'Tria un concepte',
+    selected: 'Ara en pantalla',
+    workTitle: 'Idees diferents. Formes diferents.',
+    workIntro:
+      'La web d’un estudi no hauria de semblar una eina de treball. Cada concepte explora un llenguatge i una necessitat diferents.',
+    concept: 'Concepte de portfolio',
+    approach: 'Veure l’enfocament',
+    demo: 'Obre la demo',
+    caseLabels: ['Objectiu', 'Decisió', 'Què pots provar'],
+    projectNotes: [
+      [
+        'Ajudar a valorar la mirada de l’estudi abans de consultar.',
+        'Donar protagonisme a l’espai i als materials, sense inventar obres ni clients.',
+        'Obrir la galeria, canviar d’imatge i provar la consulta local sense enviar dades.',
+      ],
+      [
+        'Explicar què es pot automatitzar sense perdre la decisió humana.',
+        'Un flux visible amb revisió abans de continuar; els estats expliquen què passa.',
+        'Iniciar una sol·licitud, aprovar-la o retornar-la i restablir la simulació.',
+      ],
+      [
+        'Ordenar els serveis i ajudar a preparar una consulta útil.',
+        'Llenguatge directe i jerarquia tranquil·la per a un sector que necessita confiança.',
+        'Triar autònom o empresa i veure com preparar una consulta d’exemple.',
+      ],
+      ['Que reservar el vermut del diumenge sigui tan fàcil com demanar-lo a la barra.', 'Barra fixa tipus tiquet a baix i tipografia de cartell; res de menús amagats.', 'Girar la pissarra del dia, triar dia i hora al tiquet i veure la carta.'],
+      ['Que algú amb dolor demani cita sense llegir de més.', 'Lexend gran, una sola crida coral i columna fixa amb la cita.', 'Tocar una zona del cos, veure el tractament i provar la cita simulada.'],
+      ['Que cada peça es vegi com en una galeria i es pugui imaginar a casa.', 'Marca enorme, tira de categories com a navegació i molt d’espai.', 'Canviar l’esmalt del gerro, afegir al cistell de prova i reservar una plaça.'],
+    ],
+    projectTypes: [
+      'Arquitectura i interiorisme',
+      'Automatització operativa',
+      'Assessoria per a negocis',
+      'Vermuteria de barri',
+      'Fisioteràpia',
+      'Taller de ceràmica',
+    ],
+    projectDescriptions: [
+      'Atelier posa l’espai al davant: fotografia àmplia, ritme pausat i tipografia editorial. És un concepte: no representa una obra construïda.',
+      'Línea explora una eina d’automatització operativa: una sol·licitud passa per revisió humana abans de continuar. Simulació local, sense serveis connectats.',
+      'Arista planteja una web sòbria per a una assessoria fictícia: serveis clars, preguntes freqüents i consulta de demostració. No presta serveis reals.',
+      'Vermut Lola és una vermuteria fictícia del Poble-sec: cartell de mercat, pissarra del vermut del dia i reserva de taula en un tiquet. Sense barra de navegació a dalt: tot a l’abast del polze.',
+      'Fisio Gràcia és una clínica fictícia per a gent que passa el dia asseguda: lletra gran que es llegeix sense esforç, cita sempre a mà i un mapa del cos per dir on fa mal.',
+      'Nua Ceràmica és un taller fictici que ven peces fetes a mà i classes de torn: galeria amb aire, selector d’esmalt que canvia la peça i places per al dissabte.',
+    ],
+    
+    deliverables: [
+      'Una web que explica la teva oferta des de la primera pantalla',
+      'Versió mòbil cuidada des del primer esbós',
+      'Un contacte fàcil de trobar',
+      'Textos i imatges revisats amb tu',
+      'Publicació i domini configurats',
+    ],
+    processTitle: 'Com treballem',
+    steps: [
+      [
+        'Parlem i acordem l’abast',
+        'Objectiu, continguts i termini, per escrit abans de començar.',
+      ],
+      [
+        'Veus una proposta real abans de construir',
+        'Revisem disseny i textos al teu mòbil i a l’ordinador.',
+      ],
+      [
+        'Publiquem i t’explico com continuar',
+        'Domini, posada en marxa i una guia breu per demanar canvis.',
+      ],
+    ],
+    stepAlts: [
+      'Esbossos d’una web en paper',
+      'Captura de la demo Atelier',
+      'Captura mòbil de la demo Línea',
+    ],
+    
+
+    aboutTitle: 'Treballes directament amb mi.',
+    about:
+      'Soc en Bruno, desenvolupador full-stack a Barcelona. Fa 3 anys que construeixo webs i aplicacions i ara treballo com a freelance.',
+    aboutMore:
+      'Parles amb la mateixa persona que dissenya i programa la teva web, des de la primera trucada fins a la publicació.',
+    github: 'Explora el meu GitHub',
+    location: 'Barcelona, treballo en remot',
+    contactTitle: 'Explica’m què vols construir.',
+    contactIntro: 'Et respondré personalment.',
+    contactChecklist: ['Què necessites', 'Per a quan', 'Què tens ja'],
+    email: 'Escriu-me',
+    subject: 'Parlem del meu projecte',
+    footer: 'Desenvolupament web independent',
+    voiceGuide: 'Guia per triar veu',
+    back: 'Torna a dalt',
+  },
+  en: {
+    title: 'Bruno Murua · Independent web development',
+    description:
+      'Distinctive websites and custom digital tools. Freelance development from Barcelona, with direct communication and a clear scope.',
+    captureNote:
+      'Actual screenshots of the English demos. Self-initiated concepts, not clients or built projects.',
+    close: 'Close project',
+    skip: 'Skip to content',
+    home: 'Bruno Murua, home',
+    nav: ['Projects', 'What I do', 'About me'],
+    talk: 'Let’s talk',
+    language: 'Language',
+    heading: ['Your business, made clear.', 'The next step, made easy.'],
+    intro:
+      'I design and build websites that explain your offer, give people a reason to choose you and make contact easy. Based in Barcelona, working directly with you.',
+    explore: 'Explore the concepts',
+    notice: 'Self-initiated concepts. Not client commissions.',
+    navLabel: 'Sections',
+    compareLabel: 'Sketch ↔ Web',
+    compareNotes: ['how it starts', 'how it ends up'],
+    compareAria: 'Compare the sketch with the finished website',
+    compareValue: 'sketch visible',
+    sketchAlt: 'Ballpoint sketch of the website',
+    serviceTitle: 'What you get',
+    select: 'Choose a concept',
+    selected: 'On screen now',
+    workTitle: 'Different ideas. Different expressions.',
+    workIntro:
+      'A studio website shouldn’t look like a workplace tool. Each concept explores a different visual language and a different need.',
+    concept: 'Portfolio concept',
+    approach: 'Explore the approach',
+    demo: 'Open the demo',
+    caseLabels: ['Goal', 'Decision', 'What you can try'],
+    projectNotes: [
+      [
+        'Help visitors understand the studio’s perspective before getting in touch.',
+        'Put space and materials first, without inventing buildings or clients.',
+        'Open the gallery, change the image and try a local enquiry without sending data.',
+      ],
+      [
+        'Explain what can be automated while keeping people in control.',
+        'A visible workflow with review before proceeding; states explain what happens.',
+        'Start a request, approve or return it, and reset the simulation.',
+      ],
+      [
+        'Organise services and help visitors prepare a useful enquiry.',
+        'Direct language and a calm hierarchy for a sector that relies on trust.',
+        'Choose self-employed or company and see how to prepare an example enquiry.',
+      ],
+      ['Booking Sunday vermouth should be as easy as ordering at the bar.', 'A fixed ticket bar at the bottom and poster type; no hidden menus.', 'Flip the board of the day, pick a day and time on the ticket and see the menu.'],
+      ['Someone in pain should book without reading too much.', 'Large Lexend, a single coral call to action and a fixed booking column.', 'Tap a body area, see the treatment and try the simulated booking.'],
+      ['Every piece should look like it is in a gallery and be easy to picture at home.', 'A huge wordmark, a category strip as navigation and plenty of space.', 'Change the vase glaze, add to the demo cart and book a class spot.'],
+    ],
+    projectTypes: [
+      'Architecture and interiors',
+      'Workflow automation',
+      'Business advisory',
+      'Neighbourhood vermouth bar',
+      'Physiotherapy',
+      'Ceramics studio',
+    ],
+    projectDescriptions: [
+      'Atelier puts space first: expansive photography, an unhurried pace and editorial typography. It is a concept and does not depict a built project.',
+      'Línea explores a workflow tool: a request goes through human review before moving forward. A local simulation, with no connected services.',
+      'Arista explores an understated website for a fictional advisory firm: clear services, frequently asked questions and a demonstration enquiry. It provides no real services.',
+      'Vermut Lola is a fictional vermouth bar in Poble-sec: market-poster type, a board with the vermouth of the day and table booking on a ticket. No top navigation: everything within thumb reach.',
+      'Fisio Gràcia is a fictional clinic for people who sit all day: large, easy-to-read type, booking always at hand and a body map to say where it hurts.',
+      'Nua Ceràmica is a fictional studio selling handmade pieces and wheel classes: an airy gallery, a glaze picker that changes the piece and Saturday class spots.',
+    ],
+    
+    deliverables: [
+      'A website that explains your offer from the first screen',
+      'A mobile version designed from the first sketch',
+      'Contact details that are easy to find',
+      'Copy and images reviewed with you',
+      'Launch and domain set up',
+    ],
+    processTitle: 'How we work',
+    steps: [
+      [
+        'We talk and agree on the scope',
+        'Goal, content and timeline, in writing before we start.',
+      ],
+      [
+        'You see a real proposal before anything is built',
+        'We review design and copy on your phone and on desktop.',
+      ],
+      [
+        'We launch and I show you what comes next',
+        'Domain, go-live and a short guide for requesting changes.',
+      ],
+    ],
+    stepAlts: [
+      'Paper sketches of a website',
+      'Screenshot of the Atelier demo',
+      'Mobile screenshot of the Línea demo',
+    ],
+    
+    aboutTitle: 'You work directly with me.',
+    about:
+      'I’m Bruno, a full-stack developer in Barcelona. I’ve spent 3 years building websites and applications and now work as a freelancer.',
+    aboutMore:
+      'You talk to the same person who designs and builds your website, from the first call to launch.',
+    github: 'Explore my GitHub',
+    location: 'Barcelona, working remotely',
+    contactTitle: 'Tell me what you want to build.',
+    contactIntro: 'I’ll reply personally.',
+    contactChecklist: ['What you need', 'Your timeline', 'What you already have'],
+    email: 'Write to me',
+    subject: 'Let’s talk about my project',
+    footer: 'Independent web development',
+    voiceGuide: 'Voice selection guide',
+    back: 'Back to top',
+  },
+}
+export type Locale = keyof typeof copy

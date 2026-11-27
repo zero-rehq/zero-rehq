@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bruno · Guía de voz / Guia de veu / Voice guide</title><style>body{font:18px/1.6 system-ui,sans-serif;max-width:850px;margin:0 auto;padding:32px 24px;color:#20252c;background:#fbfcfd}
+h1{font-size:clamp(32px,6vw,56px);line-height:1.1;letter-spacing:-.04em}
+label,.control-label{display:block;font-weight:650;margin:20px 0 0}
+.choice-group{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px}
+.choice-group button{display:flex;align-items:center;gap:10px;min-height:48px;min-width:0;padding:12px 14px;border:1px solid #748194;border-radius:6px;background:#fff;color:#20252c;font:600 16px/1.4 system-ui,sans-serif;text-align:left;cursor:pointer}
+.choice-group button::before{content:'';box-sizing:border-box;flex:0 0 16px;width:16px;height:16px;border:1.5px solid currentColor;border-radius:50%}
+.choice-group button[aria-checked=true]{background:#3155fa;border-color:#3155fa;color:#fff}
+.choice-group button[aria-checked=true]::before{background:currentColor;box-shadow:inset 0 0 0 3px #3155fa}
+.choice-group button:hover:not([aria-checked=true]){background:#eeeff2}
+textarea{font:inherit;width:100%;box-sizing:border-box;padding:12px;border:1px solid #748194;border-radius:6px;background:#fff;color:inherit;min-height:160px;resize:vertical}
+a{color:#1746a3;display:inline-block;padding:12px 0;margin-right:24px}
+a:focus-visible,button:focus-visible,textarea:focus-visible{outline:3px solid #3155fa;outline-offset:4px}
+#recommendation{border-left:4px solid #3155fa;padding:12px 20px}
+#rights{padding:16px;background:#fff1db;border:1px solid #c38d36}
+footer{font-size:14px;border-top:1px solid #c9d0d8;margin-top:32px;padding-top:12px}
+@media(max-width:600px){.choice-group{grid-template-columns:1fr}.choice-group button{min-height:48px}body{padding:24px 20px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style></head><body>
+<main><p id="language-label" class="control-label">Idioma de la locución</p><div id="language" class="choice-group" role="radiogroup" aria-labelledby="language-label"><button type="button" role="radio" data-value="es" lang="es" aria-checked="true" tabindex="0">Castellano</button><button type="button" role="radio" data-value="ca" lang="ca" aria-checked="false" tabindex="-1">Català</button><button type="button" role="radio" data-value="en" lang="en" aria-checked="false" tabindex="-1">English</button></div><h1 id="title">Elige una voz que encaje</h1><p id="intro"></p><p id="tone-label" class="control-label"></p><div id="tone" class="choice-group" role="radiogroup" aria-labelledby="tone-label"><button type="button" role="radio" data-value="0" aria-checked="true" tabindex="0"></button><button type="button" role="radio" data-value="1" aria-checked="false" tabindex="-1"></button><button type="button" role="radio" data-value="2" aria-checked="false" tabindex="-1"></button></div><p id="recommendation" role="status" aria-live="polite"></p><label id="sample-label" for="sample"></label><textarea id="sample" spellcheck="true"></textarea><section aria-labelledby="recommendedTitle"><h2 id="recommendedTitle"></h2><p id="recommendedNote"></p><ul id="recommendedVoices"></ul></section><h2 id="tips"></h2><ul id="items"></ul><p id="rights"></p><nav aria-label="ElevenLabs"><a id="voices" href="https://elevenlabs.io/" target="_blank" rel="noopener noreferrer"></a><a id="docs" href="https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices" target="_blank" rel="noopener noreferrer"></a></nav></main><footer>Bruno · Ayuda de producción / Ajuda de producció / Production help · 27/11/2026</footer>
+<script>const translations={"es":{"label":"Castellano","title":"Elige una voz que encaje","intro":"Define el idioma y el tono antes de generar. Escucha una muestra corta con tu propio texto.","language":"Idioma de la locución","tone":"Tono del proyecto","natural":"Cercano y natural","professional":"Profesional y sobrio","energetic":"Ágil y expresivo","advice":["Busca una voz conversacional: claridad, pausas naturales y energía moderada.","Busca una voz serena y precisa. Evita solemnidad o dramatismo que resten claridad.","Busca una voz con energía controlada. No sacrifiques comprensión por velocidad."],"sample":"Texto para probar la voz","tips":"Buenas prácticas","items":["Prueba nombres y palabras importantes con el texto real. Para catalán, comprueba la pronunciación: no basta con que la voz suene parecida.","Empieza a velocidad normal y usa puntuación natural. Ajusta el guion antes de acelerar artificialmente.","Comprueba el modelo elegido: Eleven v3 y v4 no admiten etiquetas SSML break.","Escucha el resultado completo y mide su duración antes de sincronizar el vídeo."],"rights":"ElevenLabs Free: esta prueba es privada. No publiques esta locución en un gig comercial. Pagar después no acredita derechos retroactivos.","voices":"Elegir voz en ElevenLabs","docs":"Consultar guía oficial","recommendedTitle":"Voces recomendadas para el guion castellano","recommendedNote":"Observadas en ElevenLabs el 27/11/2026. Para esta preview se eligió Bastian Reyes - Young. Escucha las muestras y la toma completa: la expresividad no está aprobada todavía.","recommendedVoices":["Vicente - Chilean & Professional","Javier Riveros","Bastian Reyes - Young"],"script":"Tu negocio merece una web con personalidad. Arquitectura editorial. Software claro. Diseño corporativo con carácter. Soy Bruno. Cuéntame qué necesitas y creemos tu próxima web."},"ca":{"label":"Català","title":"Tria una veu que encaixi","intro":"Defineix la llengua i el to abans de generar. Escolta una mostra curta amb el teu text.","language":"Llengua de la locució","tone":"To del projecte","natural":"Proper i natural","professional":"Professional i sobri","energetic":"Àgil i expressiu","advice":["Busca una veu conversacional: claredat, pauses naturals i energia moderada.","Busca una veu serena i precisa. Evita una solemnitat o un dramatisme que restin claredat.","Busca una veu amb energia controlada. No sacrifiquis la comprensió per la velocitat."],"sample":"Text per provar la veu","tips":"Bones pràctiques","items":["Prova els noms i les paraules importants amb el text real. En català, comprova la pronunciació: no n’hi ha prou que la veu s’hi assembli.","Comença a velocitat normal i fes servir puntuació natural. Ajusta el guió abans d’accelerar artificialment.","Comprova el model triat: Eleven v3 i v4 no admeten etiquetes SSML break.","Escolta el resultat complet i mesura’n la durada abans de sincronitzar el vídeo."],"rights":"ElevenLabs Free: aquesta prova és privada. No publiquis aquesta locució en un gig comercial. Pagar més tard no acredita drets retroactius.","voices":"Triar veu a ElevenLabs","docs":"Consultar la guia oficial","recommendedTitle":"Veus recomanades per al guió en català","recommendedNote":"Observades a ElevenLabs el 27/11/2026. Per a aquesta preview es va triar Enric. Escolta les mostres i la presa completa: encara no se n’ha aprovat l’expressivitat.","recommendedVoices":["Ona - Customer Service, Catalan","Núria - Catala","Enric - Customer Support & Call Center"],"script":"El teu negoci mereix una web amb personalitat. Arquitectura editorial. Programari clar. Disseny corporatiu amb caràcter. Soc en Bruno. Explica’m què necessites i creem la teva pròxima web."},"en":{"label":"English","title":"Choose a voice that fits","intro":"Set the language and tone before generating. Listen to a short sample using your own script.","language":"Narration language","tone":"Project tone","natural":"Warm and natural","professional":"Professional and restrained","energetic":"Brisk and expressive","advice":["Look for conversational delivery: clear words, natural pauses and moderate energy.","Look for calm, precise delivery. Avoid solemnity or drama that reduces clarity.","Look for controlled energy. Never trade intelligibility for speed."],"sample":"Script to test the voice","tips":"Best practices","items":["Test important names and words using the actual script. For Catalan, verify pronunciation rather than assuming a similar-sounding voice is sufficient.","Start at normal speed and use natural punctuation. Edit the script before artificially speeding up speech.","Check the selected model: Eleven v3 and v4 do not support SSML break tags.","Listen to the full result and measure its duration before syncing the video."],"rights":"ElevenLabs Free: this test is private. Do not publish this narration in a commercial gig. Paying later does not establish retroactive rights.","voices":"Choose a voice in ElevenLabs","docs":"Read the official guide","recommendedTitle":"Voices recommended for the English script","recommendedNote":"Observed in ElevenLabs on 27 November 2026. Derek was selected for this preview. Listen to the samples and full take: expressiveness has not yet been approved.","recommendedVoices":["Hale - Smooth, Confident and Persuasive","Derek - Fun & Energetic","Christina - Energetic Commercial… (name truncated in the UI)"],"script":"Your business deserves a website with a point of view. Editorial architecture. Clear software. Confident corporate design. I’m Bruno. Tell me what you need, and let’s build your next website."}};
+const language = document.getElementById('language');
+const tone = document.getElementById('tone');
+const sample = document.getElementById('sample');
+const drafts = Object.fromEntries(Object.entries(translations).map(([lang, copy]) => [lang, copy.script]));
+let currentLanguage = 'es';
+let currentTone = 0;
+function setSelection(group, value) {
+  for (const button of group.querySelectorAll('[role="radio"]')) {
+    const selected = button.dataset.value === String(value);
+    button.setAttribute('aria-checked', String(selected));
+    button.tabIndex = selected ? 0 : -1;
+  }
+}
+function updateAdvice() {
+  document.getElementById('recommendation').textContent = translations[currentLanguage].advice[currentTone];
+}
+function updateLanguage() {
+  const copy = translations[currentLanguage];
+  document.documentElement.lang = currentLanguage;
+  document.title = 'Bruno · ' + copy.title;
+  for (const id of ['title','intro','tips','rights','voices','docs','recommendedTitle','recommendedNote']) document.getElementById(id).textContent = copy[id];
+  document.getElementById('language-label').textContent = copy.language;
+  document.getElementById('tone-label').textContent = copy.tone;
+  document.getElementById('sample-label').textContent = copy.sample;
+  ['natural','professional','energetic'].forEach((key, index) => { tone.querySelectorAll('[role="radio"]')[index].textContent = copy[key]; });
+  sample.value = drafts[currentLanguage];
+  for (const [id, entries] of [['recommendedVoices', copy.recommendedVoices], ['items', copy.items]]) {
+    document.getElementById(id).replaceChildren(...entries.map(text => { const li = document.createElement('li'); li.textContent = text; return li; }));
+  }
+  setSelection(language, currentLanguage);
+  setSelection(tone, currentTone);
+  updateAdvice();
+}
+function choose(group, button) {
+  if (group === language) {
+    drafts[currentLanguage] = sample.value;
+    currentLanguage = button.dataset.value;
+    updateLanguage();
+  } else {
+    currentTone = Number(button.dataset.value);
+    setSelection(tone, currentTone);
+    updateAdvice();
+  }
+}
+for (const group of [language, tone]) {
+  group.addEventListener('click', event => {
+    const button = event.target.closest('button[role="radio"]');
+    if (button) choose(group, button);
+  });
+  group.addEventListener('keydown', event => {
+    if (!['ArrowRight','ArrowDown','ArrowLeft','ArrowUp','Home','End'].includes(event.key)) return;
+    const buttons = [...group.querySelectorAll('[role="radio"]')];
+    const index = buttons.indexOf(document.activeElement);
+    if (index < 0) return;
+    event.preventDefault();
+    const next = event.key === 'Home' ? 0 : event.key === 'End' ? buttons.length - 1 : (index + (['ArrowRight','ArrowDown'].includes(event.key) ? 1 : -1) + buttons.length) % buttons.length;
+    choose(group, buttons[next]);
+    buttons[next].focus();
+  });
+}
+sample.addEventListener('input', () => { drafts[currentLanguage] = sample.value; });
+const requested = new URLSearchParams(location.search).get('lang');
+if (Object.hasOwn(translations, requested)) currentLanguage = requested;
+updateLanguage();</script></body></html>

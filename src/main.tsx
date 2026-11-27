@@ -20,6 +20,8 @@ declare module '@tanstack/react-router' {
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <RouterProvider router={router} />
-    <Analytics />
+    {!['localhost', '127.0.0.1', '[::1]'].includes(
+      window.location.hostname,
+    ) && <Analytics />}
   </StrictMode>,
 )
