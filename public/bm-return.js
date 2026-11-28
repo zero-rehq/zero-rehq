@@ -1,11 +1,11 @@
-(() => {
+const setupBrunoReturnDock = () => {
   const lang = ['es', 'ca', 'en'].includes(document.documentElement.lang) ? document.documentElement.lang : 'es'
   const slug = (location.pathname.match(/(atelier|linea|arista|vermut|fisio|ceramica)/) || [])[1]
   const t = {
-    es: { back: 'Portfolio de Bruno', backLabel: 'Volver al portfolio de Bruno Murua', sketch: 'Ver boceto', title: 'Así lo dibujé antes de construirlo', range: 'Comparar boceto y web', close: 'Cerrar boceto' },
-    ca: { back: 'Portfolio d’en Bruno', backLabel: 'Torna al portfolio d’en Bruno Murua', sketch: 'Veure esbós', title: 'Així ho vaig dibuixar abans de construir-ho', range: 'Comparar esbós i web', close: 'Tanca l’esbós' },
-    en: { back: 'Bruno’s portfolio', backLabel: 'Back to Bruno Murua’s portfolio', sketch: 'See sketch', title: 'How I sketched it before building it', range: 'Compare sketch and website', close: 'Close sketch' },
-  }[lang]
+              es: { back: 'Portfolio de Bruno', backLabel: 'Volver al portfolio de Bruno Murua', sketch: 'Ver boceto', title: 'Así lo pensé', wireframe: 'Boceto', alt: 'Boceto de la estructura de esta web', range: 'Comparar boceto y web', close: 'Cerrar boceto' },
+              ca: { back: 'Portfolio d’en Bruno', backLabel: 'Torna al portfolio d’en Bruno Murua', sketch: 'Veure esbós', title: 'Així ho vaig pensar', wireframe: 'Esbós', alt: 'Esbós de l’estructura d’aquest web', range: 'Comparar esbós i web', close: 'Tanca l’esbós' },
+              en: { back: 'Bruno’s portfolio', backLabel: 'Back to Bruno Murua’s portfolio', sketch: 'See sketch', title: 'The thinking behind it', wireframe: 'Sketch', alt: 'Sketch of this website’s structure', range: 'Compare sketch and website', close: 'Close sketch' },
+            }[lang]
   const css = document.createElement('style')
   css.textContent = `.bm-dock{position:fixed;left:16px;bottom:16px;z-index:2147483000;display:flex;gap:8px;align-items:center;transition:transform .24s cubic-bezier(.23,1,.32,1),opacity .24s cubic-bezier(.23,1,.32,1)}.bm-dock[data-hidden="true"]{transform:translateY(calc(100% + 24px));opacity:0}.bm-dock[data-edge="top"][data-hidden="true"]{transform:translateY(calc(-100% - 24px))}.bm-dock a,.bm-dock button{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:6px 16px 6px 6px;border:0;border-radius:999px;background:rgba(28,29,33,.88);color:#f3f1ea;font:600 15px/1 system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer}.bm-dock button{padding:6px 16px}.bm-dock b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#2f4cf5;color:#fff;font:800 13px/1 system-ui,sans-serif;letter-spacing:-.04em}.bm-dock :is(a,button):hover{background:rgba(28,29,33,.97)}.bm-dock :is(a,button):focus-visible,.bm-sk :is(button,[role=slider]):focus-visible{outline:3px solid #ff6b3d;outline-offset:3px}.bm-sk{position:fixed;inset:0;z-index:2147483001;display:grid;place-items:center;padding:24px;background:rgba(16,18,24,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}.bm-sk-card{position:relative;width:min(1200px,100%);background:#f3f1ea;color:#1c1d21;border-radius:16px;padding:18px;box-shadow:0 24px 80px rgba(0,0,0,.35);font:16px/1.5 system-ui,sans-serif;opacity:1;transform:none;transition:opacity .2s cubic-bezier(.23,1,.32,1),transform .2s cubic-bezier(.23,1,.32,1)}@starting-style{.bm-sk-card{opacity:0;transform:translateY(10px)}}.bm-sk-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:12px}.bm-sk-head h2{margin:0;font:700 clamp(18px,2.2vw,24px)/1.2 system-ui,sans-serif}.bm-sk-head button{min-width:44px;min-height:44px;border-radius:50%;border:1px solid #c9c3b6;background:transparent;font:600 22px/1 system-ui;cursor:pointer;color:#1c1d21}.bm-sk-stage{position:relative;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:#fff;touch-action:none}.bm-sk-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}.bm-sk-stage .bm-sk-top{clip-path:inset(0 calc(100% - var(--bm-pos,50%)) 0 0)}.bm-sk-handle{position:absolute;top:0;bottom:0;left:var(--bm-pos,50%);width:44px;margin-left:-22px;display:grid;place-items:center;cursor:ew-resize}.bm-sk-handle::before{content:"";position:absolute;top:0;bottom:0;left:21px;width:2px;background:#2f4cf5}.bm-sk-handle span{position:relative;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#2f4cf5;color:#fff;font:700 16px/1 system-ui}.bm-sk-labels{display:flex;justify-content:space-between;margin-top:10px;font:600 15px/1.2 system-ui;color:#4a4a52}@media (prefers-reduced-motion:reduce){.bm-dock,.bm-sk-card{transition:none}}@media (max-width:480px){.bm-dock .bm-dock-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.bm-dock a{padding-right:12px}}@media print{.bm-dock{display:none}}`
   document.head.append(css)
@@ -74,9 +74,9 @@
     wrap.querySelector('.bm-sk-web').src = '/studies/' + slug + '-' + lang + '.png'
     const top = wrap.querySelector('.bm-sk-top')
     top.src = '/media/sketch-' + slug + '.webp'
-    top.alt = t.title
+    top.alt = t.alt
     const [l1, l2] = wrap.querySelectorAll('.bm-sk-labels span')
-    l1.textContent = lang === 'en' ? 'Sketch' : lang === 'ca' ? 'Esbós' : 'Boceto'
+    l1.textContent = t.wireframe
     l2.textContent = 'Web'
     const stage = wrap.querySelector('.bm-sk-stage')
     const handle = wrap.querySelector('.bm-sk-handle')
@@ -121,4 +121,5 @@
     })
   }, { passive: true })
   dock.addEventListener('focusin', () => { dock.dataset.hidden = 'false' })
-})()
+};
+setupBrunoReturnDock();
