@@ -599,8 +599,12 @@ export function Portfolio() {
           Bruno Murua<span>© {new Date().getFullYear()}</span>
         </a>
         <span>{t.footer}</span>
-        <a href={`/voz/?lang=${locale}`}>
-          {t.voiceGuide}
+        <a
+            href="https://www.linkedin.com/in/bruno-murua"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
           <ArrowUpRight size={15} aria-hidden="true" />
         </a>
         <a href="#inicio">
