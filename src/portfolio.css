@@ -898,6 +898,15 @@
   text-decoration: underline;
   text-underline-offset: 5px;
 }
+.bm-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 24px;
+}
+.bm-profile-links a + a {
+  color: var(--text-muted);
+  font-weight: 400;
+}
 .bm-location {
   display: block;
   margin-top: 14px;
