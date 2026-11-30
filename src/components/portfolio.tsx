@@ -548,6 +548,10 @@ export function Portfolio() {
               <h2 id="about-title">{t.aboutTitle}</h2>
               <p>{t.about}</p>
               <p>{t.aboutMore}</p>
+              <a href="/experiencia">
+                {locale === 'en' ? 'My experience (in Spanish)' : locale === 'ca' ? 'La meva experiència (en castellà)' : 'Mi experiencia, más allá del portfolio'}
+                <ArrowUpRight size={17} aria-hidden="true" />
+              </a>
               <div className="bm-profile-links">
                 <a
                   href="https://www.linkedin.com/in/bruno-murua"
@@ -609,6 +613,7 @@ export function Portfolio() {
           Bruno Murua<span>© {new Date().getFullYear()}</span>
         </a>
         <span>{t.footer}</span>
+        <a href="/experiencia">{locale === 'en' ? 'Experience (ES)' : locale === 'ca' ? 'Experiència (ES)' : 'Experiencia'}</a>
 
         <a href="#inicio">
           {t.back}
